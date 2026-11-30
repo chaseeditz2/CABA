@@ -11,10 +11,10 @@
 const owners = [
     {
         number: "01",
-        name: "VACANT",
+        name: "JGOLDENPIG",
+        callsign: "Boss",
         role: "Flight Leader",
-        description: "Leads the flight team and oversees demonstration operations.",
-        status: "Position Open"
+        description: "Leads the flight team and oversees demonstration operations."
     },
     {
         number: "02",
@@ -56,13 +56,14 @@ const owners = [
         name: "VACANT",
         role: "Narrator",
         description: "Provides narration and commentary during demonstrations.",
-        status: "Position Open"
+        status: "Not Taken, Non appliable"
     },
     {
         number: "08",
-        name: "JGOLDENPIG",
+        name: "VACANT",
         role: "Events Coordinator",
-        description: "Helps organize events and coordinate demonstration activities."
+        description: "Helps organize events and coordinate demonstration activities.",
+        status: "Not Taken, Non Appliable"
     }
 ];
 
