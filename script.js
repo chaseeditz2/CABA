@@ -3,7 +3,10 @@
    CABA WEBSITE — MAIN JAVASCRIPT
    ================================= */
 
-/* OWNER / FLIGHT POSITIONS */
+
+/* =================================
+   OWNERS / FLIGHT POSITIONS
+   ================================= */
 
 const owners = [
     {
@@ -64,7 +67,9 @@ const owners = [
 ];
 
 
-/* SUPPORT TEAM */
+/* =================================
+   SUPPORT TEAM
+   ================================= */
 
 const support = [
     {
@@ -107,7 +112,37 @@ const support = [
 ];
 
 
-/* CREATE PROFILE CARDS */
+/* =================================
+   PARTNERS
+   ================================= */
+
+const partners = [
+    {
+        name: "Combined Arms International Airshows",
+        description: "International airshow organization and aviation event partner.",
+        link: "https://discord.gg/kYbY3WF4Nb"
+    },
+    {
+        name: "Combined Arms F-22 Raptor Demo Team",
+        description: "F-22 Raptor demonstration team.",
+        link: "https://discord.gg/c4MbKS56NT"
+    },
+    {
+        name: "Combined Arms F-16 Viper Demo Team",
+        description: "F-16 Viper demonstration team.",
+        link: "https://discord.gg/ZbneWmQYfj"
+    },
+    {
+        name: "Combined Arms F-35A Demo Team",
+        description: "F-35A demonstration team.",
+        link: "https://discord.gg/x7YBXVpTk"
+    }
+];
+
+
+/* =================================
+   CREATE OWNER AND SUPPORT CARDS
+   ================================= */
 
 function createProfiles(profiles, containerId) {
     const container = document.getElementById(containerId);
@@ -127,26 +162,39 @@ function createProfiles(profiles, containerId) {
             ? `${person.name} "${person.callsign}"`
             : person.name;
 
-        card.innerHTML = `
-            <span class="profile-index">${person.number}</span>
-            <h3 class="profile-name">${displayName}</h3>
-            <p class="profile-role">${person.role}</p>
-            <p class="profile-description">${person.description}</p>
-            ${
-                person.status
-                    ? `<span class="profile-status">${person.status}</span>`
-                    : ""
-            }
-        `;
+        const index = document.createElement("span");
+        index.className = "profile-index";
+        index.textContent = person.number;
+
+        const heading = document.createElement("h3");
+        heading.className = "profile-name";
+        heading.textContent = displayName;
+
+        const role = document.createElement("p");
+        role.className = "profile-role";
+        role.textContent = person.role;
+
+        const description = document.createElement("p");
+        description.className = "profile-description";
+        description.textContent = person.description;
+
+        card.append(index, heading, role, description);
+
+        if (person.status) {
+            const status = document.createElement("span");
+            status.className = "profile-status";
+            status.textContent = person.status;
+            card.appendChild(status);
+        }
 
         container.appendChild(card);
     });
 }
 
 
-/* PARTNERS */
-
-const partners = [];
+/* =================================
+   CREATE PARTNER CARDS
+   ================================= */
 
 function createPartners() {
     const container = document.getElementById("partner-grid");
@@ -158,37 +206,36 @@ function createPartners() {
 
     container.innerHTML = "";
 
-    if (partners.length === 0) {
-        container.innerHTML = `
-            <p class="empty-message">
-                Partnership information will be announced here.
-            </p>
-        `;
-        return;
-    }
-
     partners.forEach(partner => {
         const card = document.createElement("article");
         card.className = "partner-card";
 
-        card.innerHTML = `
-            <h3>${partner.name}</h3>
-            <p>${partner.description}</p>
-        `;
+        const heading = document.createElement("h3");
+        heading.textContent = partner.name;
 
+        const description = document.createElement("p");
+        description.textContent = partner.description;
+
+        const link = document.createElement("a");
+        link.href = partner.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.className = "partner-link";
+        link.textContent = "VISIT DISCORD →";
+
+        card.append(heading, description, link);
         container.appendChild(card);
     });
 }
 
 
-/* NAVIGATION ACTIVE SECTION */
+/* =================================
+   ACTIVE NAVIGATION
+   ================================= */
 
 function setupNavigation() {
     const navLinks = document.querySelectorAll(".navbar nav a");
-
-    const sections = document.querySelectorAll(
-        "section[id]"
-    );
+    const sections = document.querySelectorAll("section[id]");
 
     if (!("IntersectionObserver" in window)) {
         return;
@@ -213,7 +260,9 @@ function setupNavigation() {
 }
 
 
-/* INITIALIZE WEBSITE */
+/* =================================
+   INITIALIZE WEBSITE
+   ================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
     createProfiles(owners, "owners-grid");
@@ -223,4 +272,3 @@ document.addEventListener("DOMContentLoaded", () => {
 
     console.log("CABA website initialized successfully.");
 });
-
