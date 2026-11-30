@@ -1,1 +1,567 @@
 
+/* =================================
+   CABA WEBSITE — MAIN STYLESHEET
+   ================================= */
+
+:root {
+    --navy: #071525;
+    --navy-light: #10263D;
+    --blue: #1c4265;
+    --gold: #D9AD52;
+    --white: #F4F6F9;
+    --muted: #A6B3C1;
+    --line: rgba(244, 246, 249, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* =================================
+   NAVIGATION
+   ================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 14px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: rgba(7, 21, 37, 0.97);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 190px;
+}
+
+.brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.brand div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand strong {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+
+.navbar nav a {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: color 0.2s ease;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--gold);
+}
+
+/* =================================
+   HERO / HOMEPAGE BANNER
+   ================================= */
+
+.hero {
+    min-height: 570px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    overflow: hidden;
+    background:
+        linear-gradient(110deg, rgba(7, 21, 37, 0.98), rgba(16, 38, 61, 0.88)),
+        repeating-linear-gradient(
+            135deg,
+            transparent,
+            transparent 45px,
+            rgba(217, 173, 82, 0.035) 46px,
+            rgba(217, 173, 82, 0.035) 47px
+        );
+    border-bottom: 1px solid var(--line);
+}
+
+.hero::after {
+    content: "CABA";
+    position: absolute;
+    right: 5%;
+    bottom: -70px;
+    font-size: clamp(150px, 25vw, 330px);
+    font-weight: 900;
+    letter-spacing: -15px;
+    color: rgba(244, 246, 249, 0.025);
+    pointer-events: none;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent 60%,
+        rgba(217, 173, 82, 0.035)
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.05;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 580px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.main-button:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.hero-label {
+    margin-top: 55px;
+    padding-top: 17px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* =================================
+   GENERAL SECTIONS
+   ================================= */
+
+.section {
+    padding: 95px 10%;
+    background: var(--navy);
+}
+
+.dark-section {
+    background: #091B2D;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+    margin-bottom: 45px;
+    max-width: 700px;
+}
+
+.section-heading h2 {
+    font-size: clamp(27px, 4vw, 42px);
+    line-height: 1.15;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.section-heading::before {
+    content: " ";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 22px;
+}
+
+/* =================================
+   MISSION SECTION
+   ================================= */
+
+.mission-content {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 850px;
+}
+
+.mission-number {
+    color: var(--gold);
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.mission-content p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 700px;
+}
+
+/* =================================
+   ORGANIZATION SECTION
+   ================================= */
+
+.organization-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.organization-card {
+    padding: 28px;
+    background: var(--navy-light);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.organization-card:hover {
+    transform: translateY(-5px);
+    background: var(--blue);
+}
+
+.card-number {
+    display: block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.organization-card h3 {
+    font-size: 17px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.organization-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =================================
+   OWNERS AND SUPPORT PROFILES
+   ================================= */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.profile-card {
+    min-width: 0;
+    padding: 25px;
+    background: var(--navy-light);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+.profile-index {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.profile-name {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.profile-role {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+.profile-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+.profile-status {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 4px 9px;
+    border: 1px solid rgba(217, 173, 82, 0.4);
+    color: var(--gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* =================================
+   PARTNERS
+   ================================= */
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.partner-card {
+    padding: 25px;
+    background: var(--navy-light);
+    border: 1px solid var(--line);
+    text-align: center;
+}
+
+.partner-card h3 {
+    font-size: 17px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.partner-card p {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    padding: 25px;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =================================
+   MEDIA
+   ================================= */
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.media-placeholder {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background:
+        linear-gradient(135deg, var(--navy-light), #0B2035);
+    border: 1px solid var(--line);
+    color: var(--muted);
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* =================================
+   FOOTER
+   ================================= */
+
+footer {
+    padding: 45px 10%;
+    background: #050F1B;
+    border-top: 2px solid var(--gold);
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.footer-content strong {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.footer-content p,
+.footer-right {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.disclaimer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: #78899A;
+    font-size: 10px;
+}
+
+/* =================================
+   RESPONSIVE / MOBILE
+   ================================= */
+
+@media (max-width: 900px) {
+    .profile-grid,
+    .partner-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .organization-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 17px;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .profile-grid,
+    .partner-grid,
+    .organization-grid,
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .mission-number {
+        font-size: 38px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-right {
+        text-align: left;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+}
+
