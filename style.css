@@ -563,5 +563,20 @@ footer {
     .navbar nav a {
         font-size: 10px;
     }
+   
+.partner-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: color 0.2s ease;
+}
+
+.partner-link:hover {
+    color: var(--white);
+}
+
 }
 
