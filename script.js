@@ -131,11 +131,6 @@ const partners = [
         name: "Combined Arms F-16 Viper Demo Team",
         description: "F-16 Viper demonstration team.",
         link: "https://discord.gg/ZbneWmQYfj"
-    },
-    {
-        name: "Combined Arms F-35A Demo Team",
-        description: "F-35A demonstration team.",
-        link: "https://discord.gg/x7YBXVpTk"
     }
 ];
 
