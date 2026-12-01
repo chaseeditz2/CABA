@@ -139,7 +139,7 @@ const partners = [
     {
       number: "04",
        name: "Combined Arms F-35A Demo Team",
-       description: "F-35A II Lightning demonstration team.",
+       description: "F-35A Lighting II demonstration team.",
        link: "https://discord.gg/xHwFYFANqz"
     }
 ];
