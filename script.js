@@ -58,12 +58,6 @@ const owners = [
         role: "Narrator",
         description: "Provides narration and commentary during demonstrations.",
         status: "POSITION OPEN"
-    },
-    {
-        number: "08",
-        name: "JGOLDENPIG",
-        role: "Events Coordinator",
-        description: "Helps organize events and coordinate demonstration activities."
     }
 ];
 
