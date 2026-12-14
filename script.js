@@ -58,6 +58,13 @@ const owners = [
         role: "Narrator",
         description: "Provides narration and commentary during demonstrations.",
         status: "POSITION OPEN"
+    },
+    {
+        number: "08",
+        name: "VACANT",
+        role: "Event Coodinator",
+        description: "Helps coodinate events within CABA",
+        status: "POSITION OPEN"
     }
 ];
 
@@ -70,33 +77,32 @@ const support = [
     {
         number: "01",
         name: "IMSHIP",
-        callsign: "TITANIC",
         role: "Maintenance Officer",
         description: "Supports maintenance and helps keep team operations ready."
     },
     {
         number: "02",
+        name: "BRISKET",
+        role: "Public Affairs Officer",
+        description: "Contributes to CABA's public relations and helps represent the team within the community."
+    },
+    {
+        number: "03",
         name: "CHASEUU",
         role: "Executive Officer",
         description: "Represents CABA and communicates the team's work with the wider community"
     },
     {
-        number: "03",
-        name: "THOR",
-        role: "Public Affairs Official",
-        description: "Supports CABA's public presence and community connections."
-    },
-    {
         number: "04",
-        name: "MYPILOTS",
-        role: "Public Affairs Official",
-        description: "Communicates CABA activities, events, and team updates."
+        name: "THOR",
+        role: "Media Team",
+        description: "Helps take photos, videos, and other media items for CABA."
     },
     {
         number: "05",
-        name: "BRISKET",
-        role: "Public Relations Support",
-        description: "Contributes to CABA's public relations and helps represent the team within the community."
+        name: "MYPILOTS",
+        role: "Media Team",
+        description: "Helps take photos, videos, and other media items for CABA."
     },
     {
         number: "06",
