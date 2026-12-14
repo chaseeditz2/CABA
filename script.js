@@ -12,17 +12,17 @@
 const owners = [
     {
         number: "01",
-        name: "VACANT",
+        name: "Jgoldenpig",
+        callsign: "BOSS",
         role: "Flight Leader",
-        description: "Leads the flight team and oversees demonstration operations.",
-        status: "POSITION OPEN"
+        description: "Leads the flight team and oversees demonstration operations."
     },
     {
         number: "02",
-        name: "SHREDER",
-        callsign: "KITTY",
+        name: "Vacant",
         role: "Right Wingman",
-        description: "Maintains formation position and supports the flight leader."
+        description: "Maintains formation position and supports the flight leader.",
+        status: "POSITION OPEN",
     },
     {
         number: "03",
@@ -82,9 +82,9 @@ const support = [
     },
     {
         number: "02",
-        name: "JGOLDENPIG",
-        role: "Public Affairs Official",
-        description: "Represents CABA and communicates the team's work with the wider community."
+        name: "CHASEUU",
+        role: "Executive Officer",
+        description: "Represents CABA and communicates the team's work with the wider community"
     },
     {
         number: "03",
@@ -106,9 +106,21 @@ const support = [
     },
     {
         number: "06",
-        name: "CHASEUU",
-        role: "Web Developer & Moderator",
-        description: "Builds, maintains, and fixes the website while helping ensure members follow team rules."
+        name: "FREAK DOG",
+        role: "Media Team",
+        description: "Helps take photos, videos, and other media items for CABA."
+    },
+    {
+        number: "07",
+        name: "SURF",
+        role: "Media Team",
+        description: "Helps take photos, videos, and other media items for CABA."
+    },
+    {
+        number: "08",
+        name: "CRANBERRY",
+        role: "Trainee",
+        description: "Future member for CABA."
     }
 ];
 
@@ -141,6 +153,12 @@ const partners = [
        name: "Combined Arms F-35A Demo Team",
        description: "F-35A Lighting II demonstration team.",
        link: "https://discord.gg/xHwFYFANqz"
+    },
+    {
+      number: "05",
+       name: "Combined Arms Thunderbirds",
+       description: "Combined Arms Navy Thunderbirds team",
+       link: "https://discord.gg/catb"
     }
 ];
 
